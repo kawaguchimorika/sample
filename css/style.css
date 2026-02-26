@@ -1,0 +1,440 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    background-color: rgb(255, 223, 223);
+}
+
+header {
+    background-color: #333333;
+    position: fixed;
+    z-index: 10;
+    width: 100%;
+}
+
+header .navi {
+    display: flex;
+    align-items: center;
+    max-width: 1300px;
+    margin: 0 20px;
+}
+
+.navi h1 {
+    margin: 0;
+    color: white;
+    font-size: clamp(15px, 3vw, 40px);
+}
+
+#nav {
+    margin-left: auto;
+}
+
+#nav ul {
+    list-style: none;
+}
+
+#nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding-right: 15px;
+}
+
+main img {
+    width: 100%;
+}
+
+.mainvisual {
+    position: relative;
+    padding-bottom: 100px;
+}
+
+.mainvisual p {
+    position: absolute;
+    top: 0%;
+    color: white;
+}
+
+.mainvisual .text {
+    margin: 8% 0 0 4%;
+}
+
+.text .text1 {
+    font-size: clamp(20px, 4vw, 40px);
+    margin-bottom: 30px;
+    display: block;
+}
+
+.text .text2 {
+    font-size: clamp(15px, 3vw, 30px);
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+#company {
+    text-align: center;
+}
+
+.sample {
+    text-align: center;
+}
+
+.container .title ,
+.wrapper .title {
+    margin: 0 auto;
+    border-bottom: 1px black solid;
+    display: inline-block;
+    padding-block: 15px;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.company1 img {
+    width: 95%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.company1-img {
+    width: 50%;
+}
+
+.company1 {
+    display: flex;
+    padding-top: 100px;
+}
+
+.company2 {
+    width: 50%;
+}
+
+.company2 dl {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    line-height: 40px;
+    padding-top: 20px;
+}
+
+.company2 dt {
+    width: 20%;
+    font-size: 20px;
+}
+
+.company2 dd {
+    width: 80%;
+    margin: 0;
+    font-size: 20px;
+}
+
+.company2 p {
+    font-size: 18px;
+    line-height: 30px;
+    padding-top: 20px;
+}
+
+#wrapper {
+    padding: 100px 0;
+}
+
+.sample-img {
+    width: 50%;
+}
+
+.sample-tiramisu {
+    width: 50%;
+}
+
+.sample-tiramisu img {
+    width: 90%;
+    padding-left: 50px;
+    object-fit: cover;
+    height: 300px;
+}
+
+.sample1 {
+    display: flex;
+    padding-top: 100px ;
+}
+
+.sample2,
+.sample2-tiramisu {
+    width: 50%;
+}
+
+.sample2 h2,
+.sample2-tiramisu h2{
+    font-size: 25px;
+    padding-top: 10px;
+    text-align: center;
+    border-bottom: 4px red solid;
+    width: 50%;
+    padding-block: 10px;
+    margin: 0 auto;
+    white-space: nowrap;
+}
+
+.sample2 p,
+.sample2-tiramisu p {
+    font-size: 18px;
+    line-height: 30px;
+    padding-bottom: 30px;
+}
+
+.sample-img  img {
+    width: 90%;
+    height: 300px;
+    object-fit: cover;
+}
+
+#contact {
+    padding-bottom: 100px;
+}
+
+#contact a {
+    margin: 0 auto;
+    border-radius: 30px;
+    width: 200px;
+    height: 60px;
+    text-decoration: none;
+    background: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contact a:hover {
+    background-color: white;
+    color: #333333;
+    transition: all 0.5s ease;
+}
+
+.sample2 a ,
+.sample2-tiramisu a{
+    margin: 0 auto;
+    width: 150px;
+    height: 40px;
+    text-decoration: none;
+    background: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sample2 a:hover,
+.sample2-tiramisu a:hover {
+    background-color: white;
+    color: #333333;
+    transition: all 0.5s ease;
+}
+
+footer {
+    background-color: #333333;
+    height: 100px;
+}
+
+footer ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+footer ul {
+    text-align: center;
+    padding-top: 20px;
+    word-spacing: 20px;
+    margin: 0;
+}
+
+@media(max-width:800px) {
+    .navi h1 {
+        position: relative;
+        top: 10px;
+    }
+  
+
+    .container {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+
+    .company1 {
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    .company1 img {
+        width: 100%;
+        height: 700px;
+        object-fit: cover;
+    }
+
+    .company1-img {
+        width: 100%;
+    }
+
+    .company2 {
+        width: 100%;
+    }
+
+    .sample1 {
+        flex-direction: column;
+        max-width: 100%;
+        padding-top: 100px ;
+    }
+
+    .sample-img {
+        width: 100%;
+    }
+
+    .sample-tiramisu {
+        width: 100%;
+        order: 1;
+    }
+
+    .sample2-tiramisu {
+        order: 2;
+    }
+
+    .sample-tiramisu img {
+        width: 100%;
+        padding-left: 0;
+       
+    }
+
+    .sample-img  img {
+        width: 100%;
+    }
+
+    .sample2,
+    .sample2-tiramisu {
+        width: 100%;
+        padding-top: 30px;
+    }
+
+    .container .title ,
+    .wrapper .title {
+        width: 60%;
+    }
+
+    header {
+        width: 100%;
+        padding: 0;
+        z-index: 10;
+        height: 40px;  
+    }
+
+    #nav {
+        width: 300px;
+        background: #fff;
+        padding: 25px;
+        position: fixed;
+        top: 0;
+        left: -300px;
+        bottom: 0;
+        opacity: 0;
+        overflow-y: auto;
+        transition: 0.5s;
+        z-index: 20;
+    }
+
+    .open #nav {
+        left: 0;
+        opacity: 1;
+    }
+
+    #nav ul li a{
+        color: #000;
+        padding-bottom: 20px;
+    }
+
+    .hamburger {
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+        position: fixed;
+        top: 5px;
+        right: 18px;
+        transition: 0.5s;
+        z-index: 20;
+    }
+
+    .hamburger span {
+        width: 30px;
+        height: 2px;
+        background-color: #fff;
+        border-radius: 4px;
+        display: block;
+        position: absolute;
+        left: 0;
+        transition: 0.5s;
+    }
+
+    .hamburger span:nth-child(1) {
+        top: 4px;
+    }
+
+    .hamburger span:nth-child(2) {
+        top: 14px;
+    }
+
+    .hamburger span:nth-child(3) {
+        bottom: 4px;
+    }
+
+    .open .hamburger span {
+        background-color: #fff;
+    }
+
+    .open .hamburger span:nth-child(1) {
+        transform: translateY(10px) rotate(-45deg);
+    }
+
+    .open .hamburger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .open .hamburger span:nth-child(3) {
+        transform: translateY(-10px) rotate(45deg);
+    }
+
+    #mask {
+        display: none;
+        transition: 0.5s;
+    }
+
+    .open #mask {
+        width: 100%;
+        height: 100%;
+        background-color: #000;
+        cursor: pointer;
+        display: block;
+        opacity: 0.8;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 10;
+    }
+
+    #nav ul li a {
+        display: block;
+    }
+
+    .mainvisual .text {
+        margin: 10% 0 0 4%;
+    }
+
+    .text .text1 {
+        margin-bottom: 15px;
+    }
+
+}
